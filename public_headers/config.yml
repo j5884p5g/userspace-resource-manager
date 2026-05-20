@@ -5,7 +5,7 @@ branches:
     modes:
       non-blocking:
         headers:
-          - client/APIs/Include/UrmAPIs.h
+          - "client/APIs/Include/UrmAPIs.h;bash<ci/build.sh"
           - modula/Common/Include/UrmPlatformAL.h
           - extensions/Include/Extensions.h
 
